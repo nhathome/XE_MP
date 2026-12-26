@@ -1,0 +1,39 @@
+[0.399s] Invoking command in '/home/nhat/XE_MP/build/tb3_core_slam_nav': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/nhat/.gemini/antigravity/scratch/ros2_humble/ros2_ws/install/turtlebot3_teleop:/home/nhat/.gemini/antigravity/scratch/ros2_humble/ros2_ws/install/turtlebot3_example:/home/nhat/.gemini/antigravity/scratch/ros2_humble/ros2_ws/install/turtlebot3_cartographer CONDA_PROMPT_MODIFIER=(ros_humble) /home/nhat/.gemini/antigravity/scratch/ros2_humble/mamba_root/envs/ros_humble/bin/cmake --build /home/nhat/XE_MP/build/tb3_core_slam_nav -- -j4 -l4
+[2.004s] -- Found ament_cmake: 1.3.14 (/home/nhat/.gemini/antigravity/scratch/ros2_humble/mamba_root/envs/ros_humble/share/ament_cmake/cmake)
+[3.132s] -- Configuring done (1.5s)
+[3.283s] -- Generating done (0.1s)
+[3.292s] -- Build files have been written to: /home/nhat/XE_MP/build/tb3_core_slam_nav
+[3.381s] Invoked command in '/home/nhat/XE_MP/build/tb3_core_slam_nav' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/nhat/.gemini/antigravity/scratch/ros2_humble/ros2_ws/install/turtlebot3_teleop:/home/nhat/.gemini/antigravity/scratch/ros2_humble/ros2_ws/install/turtlebot3_example:/home/nhat/.gemini/antigravity/scratch/ros2_humble/ros2_ws/install/turtlebot3_cartographer CONDA_PROMPT_MODIFIER=(ros_humble) /home/nhat/.gemini/antigravity/scratch/ros2_humble/mamba_root/envs/ros_humble/bin/cmake --build /home/nhat/XE_MP/build/tb3_core_slam_nav -- -j4 -l4
+[3.391s] Invoking command in '/home/nhat/XE_MP/build/tb3_core_slam_nav': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/nhat/.gemini/antigravity/scratch/ros2_humble/ros2_ws/install/turtlebot3_teleop:/home/nhat/.gemini/antigravity/scratch/ros2_humble/ros2_ws/install/turtlebot3_example:/home/nhat/.gemini/antigravity/scratch/ros2_humble/ros2_ws/install/turtlebot3_cartographer CONDA_PROMPT_MODIFIER=(ros_humble) /home/nhat/.gemini/antigravity/scratch/ros2_humble/mamba_root/envs/ros_humble/bin/cmake --install /home/nhat/XE_MP/build/tb3_core_slam_nav
+[3.418s] -- Install configuration: ""
+[3.429s] -- Up-to-date: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/config
+[3.429s] -- Up-to-date: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/config/nav2_params.yaml
+[3.429s] -- Up-to-date: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/config/ekf_params.yaml
+[3.430s] -- Up-to-date: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/config/slam_params.yaml
+[3.430s] -- Up-to-date: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/launch
+[3.430s] -- Installing: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/launch/core_simulation.launch.py
+[3.430s] -- Up-to-date: /home/nhat/XE_MP/install/tb3_core_slam_nav/lib/tb3_core_slam_nav/go_to_goal.py
+[3.430s] -- Up-to-date: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/config
+[3.430s] -- Up-to-date: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/config/nav2_params.yaml
+[3.431s] -- Up-to-date: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/config/ekf_params.yaml
+[3.431s] -- Up-to-date: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/config/slam_params.yaml
+[3.431s] -- Up-to-date: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/launch
+[3.431s] -- Up-to-date: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/launch/core_simulation.launch.py
+[3.431s] -- Installing: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/worlds
+[3.431s] -- Installing: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/worlds/lab_corridor.world
+[3.431s] -- Up-to-date: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/ament_index/resource_index/package_run_dependencies/tb3_core_slam_nav
+[3.432s] -- Up-to-date: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/ament_index/resource_index/parent_prefix_path/tb3_core_slam_nav
+[3.432s] -- Up-to-date: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/environment/ament_prefix_path.sh
+[3.432s] -- Installing: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/environment/ament_prefix_path.dsv
+[3.432s] -- Up-to-date: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/environment/path.sh
+[3.432s] -- Installing: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/environment/path.dsv
+[3.432s] -- Up-to-date: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/local_setup.bash
+[3.432s] -- Up-to-date: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/local_setup.sh
+[3.433s] -- Up-to-date: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/local_setup.zsh
+[3.433s] -- Installing: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/local_setup.dsv
+[3.433s] -- Installing: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/package.dsv
+[3.433s] -- Up-to-date: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/ament_index/resource_index/packages/tb3_core_slam_nav
+[3.433s] -- Up-to-date: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/cmake/tb3_core_slam_navConfig.cmake
+[3.433s] -- Up-to-date: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/cmake/tb3_core_slam_navConfig-version.cmake
+[3.433s] -- Up-to-date: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/package.xml
+[3.435s] Invoked command in '/home/nhat/XE_MP/build/tb3_core_slam_nav' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/nhat/.gemini/antigravity/scratch/ros2_humble/ros2_ws/install/turtlebot3_teleop:/home/nhat/.gemini/antigravity/scratch/ros2_humble/ros2_ws/install/turtlebot3_example:/home/nhat/.gemini/antigravity/scratch/ros2_humble/ros2_ws/install/turtlebot3_cartographer CONDA_PROMPT_MODIFIER=(ros_humble) /home/nhat/.gemini/antigravity/scratch/ros2_humble/mamba_root/envs/ros_humble/bin/cmake --install /home/nhat/XE_MP/build/tb3_core_slam_nav

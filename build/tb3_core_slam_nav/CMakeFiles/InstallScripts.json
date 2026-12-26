@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/nhat/XE_MP/build/tb3_core_slam_nav/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

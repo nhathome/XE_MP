@@ -1,0 +1,35 @@
+-- Found ament_cmake: 1.3.14 (/home/nhat/.gemini/antigravity/scratch/ros2_humble/mamba_root/envs/ros_humble/share/ament_cmake/cmake)
+-- Configuring done (1.5s)
+-- Generating done (0.1s)
+-- Build files have been written to: /home/nhat/XE_MP/build/tb3_core_slam_nav
+-- Install configuration: ""
+-- Up-to-date: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/config
+-- Up-to-date: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/config/nav2_params.yaml
+-- Up-to-date: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/config/ekf_params.yaml
+-- Up-to-date: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/config/slam_params.yaml
+-- Up-to-date: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/launch
+-- Installing: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/launch/core_simulation.launch.py
+-- Up-to-date: /home/nhat/XE_MP/install/tb3_core_slam_nav/lib/tb3_core_slam_nav/go_to_goal.py
+-- Up-to-date: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/config
+-- Up-to-date: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/config/nav2_params.yaml
+-- Up-to-date: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/config/ekf_params.yaml
+-- Up-to-date: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/config/slam_params.yaml
+-- Up-to-date: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/launch
+-- Up-to-date: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/launch/core_simulation.launch.py
+-- Installing: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/worlds
+-- Installing: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/worlds/lab_corridor.world
+-- Up-to-date: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/ament_index/resource_index/package_run_dependencies/tb3_core_slam_nav
+-- Up-to-date: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/ament_index/resource_index/parent_prefix_path/tb3_core_slam_nav
+-- Up-to-date: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/environment/ament_prefix_path.sh
+-- Installing: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/environment/path.sh
+-- Installing: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/environment/path.dsv
+-- Up-to-date: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/local_setup.bash
+-- Up-to-date: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/local_setup.sh
+-- Up-to-date: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/local_setup.zsh
+-- Installing: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/local_setup.dsv
+-- Installing: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/package.dsv
+-- Up-to-date: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/ament_index/resource_index/packages/tb3_core_slam_nav
+-- Up-to-date: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/cmake/tb3_core_slam_navConfig.cmake
+-- Up-to-date: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/cmake/tb3_core_slam_navConfig-version.cmake
+-- Up-to-date: /home/nhat/XE_MP/install/tb3_core_slam_nav/share/tb3_core_slam_nav/package.xml
